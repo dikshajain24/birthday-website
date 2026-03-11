@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday ❤️</title>
+
+<style>
+
+body{
+background: linear-gradient(135deg,#ff758c,#ff7eb3);
+font-family: Arial;
+text-align:center;
+color:white;
+overflow-x:hidden;
+margin:0;
+}
+
+h1{
+font-size:50px;
+margin-top:40px;
+}
+
+.message{
+font-size:20px;
+max-width:700px;
+margin:auto;
+line-height:1.6;
+padding:20px;
+}
+
+.gallery{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.gallery img{
+width:250px;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+margin:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+transition:transform 0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:20px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+opacity:1;
+}
+100%{
+transform:translateY(-100vh);
+opacity:0;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🎂 Happy Birthday My Love ❤️</h1>
+
+<div class="message">
+
+<p>
+Today is not just your birthday… it’s the day the most amazing person came into this world.
+</p>
+
+<p>
+You make my life brighter, my days happier, and my heart fuller than I ever imagined.
+</p>
+
+<p>
+Every moment with you is special and every memory with you is priceless.
+</p>
+
+<p>
+I’m so grateful to have you in my life.
+</p>
+
+<p>
+✨ Happy Birthday to the person who means everything to me. ✨
+</p>
+
+</div>
+
+<div class="gallery">
+
+<img src="1.jpg">
+<img src="2.jpg">
+<img src="3.jpg">
+<img src="5.jpg">
+<img src="6.jpg">
+<img src="7.jpg">
+<img src="8.jpg">
+<img src="9.jpg">
+<img src="10.jpg">
+
+</div>
+
+<script>
+
+setInterval(function(){
+
+var heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(20+Math.random()*30)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(function(){
+heart.remove();
+},6000);
+
+},500);
+
+</script>
+
+</body>
+</html>
